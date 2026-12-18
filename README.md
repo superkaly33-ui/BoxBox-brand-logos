@@ -1,21 +1,24 @@
-# Box Box – Brand Logos Pack
+# Box Box - Brand Logos Pack
 
 Car brand logos for the **Standings** and **Relative** overlays of **Box Box (SuperKaly Pit Wall)** for iRacing.
 
 The logos are **not included** in the Box Box installer. Download this pack if you want to see the car brand logo next to each driver.
 
-## Installation
+## Installation (easy)
 
-1. Download **`marcas.rar`** from this repository (click the file, then **Download raw file**).
-2. Extract it with WinRAR or 7-Zip.
-3. Copy the **images inside the `marcas` folder** to:
+1. Download **`BoxBox-brand-logos.zip`** from this repository (click the file, then **Download raw file**). Don't extract it.
+2. In Box Box, open **Overlays > "Logos de coches" tab** and click **"Importar ZIP..."**.
+3. Pick the downloaded ZIP. Done: Box Box copies the logos for you.
 
-   ```
-   %APPDATA%\IRLauncher\imagenes\logos
-   ```
+## Manual installation
 
-   Paste that path in the Windows Explorer address bar and press Enter. Create the `logos` folder if it doesn't exist.
-4. Restart Box Box.
+Extract the ZIP and copy the images from the `marcas` folder to:
+
+```
+%APPDATA%\IRLauncher\imagenes\logos
+```
+
+Paste that path in the Windows Explorer address bar and press Enter. Create the `logos` folder if it doesn't exist. Then restart Box Box.
 
 Logos are kept when you update Box Box, because they live in your user folder.
 
